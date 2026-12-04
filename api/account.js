@@ -1,0 +1,2 @@
+import {createClient} from '@supabase/supabase-js';
+export default async function(req,res){if(req.method!=='DELETE')return res.status(405).end();try{const db=createClient(process.env.SUPABASE_URL,process.env.SUPABASE_SERVICE_ROLE_KEY);const {data:{user}}=await db.auth.getUser((req.headers.authorization||'').replace(/^Bearer /,''));if(!user)return res.status(401).json({error:'Cần đăng nhập'});const {error}=await db.auth.admin.deleteUser(user.id);if(error)throw error;return res.status(200).json({ok:true})}catch{return res.status(500).json({error:'Không thể xóa tài khoản'})}}

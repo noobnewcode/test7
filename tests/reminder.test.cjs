@@ -1,0 +1,2 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');
+test('reminder before midnight in Vietnam',async()=>{const {dueReminders}=await import('../reminder-core.js');const p={days:{'2027-01-02':[{time:'00:10',reminderId:'x',remindBefore:30}]}};assert.equal(dueReminders(p,new Date('2027-01-01T16:40:00Z'),'Asia/Ho_Chi_Minh').length,1);assert.equal(dueReminders(p,new Date('2027-01-01T16:55:00Z'),'Asia/Ho_Chi_Minh').length,0);p.days['2027-01-02'][0].done=true;assert.equal(dueReminders(p,new Date('2027-01-01T16:40:00Z'),'Asia/Ho_Chi_Minh').length,0)});

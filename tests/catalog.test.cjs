@@ -1,0 +1,2 @@
+const {test}=require('node:test');const a=require('node:assert/strict');
+test('expanded catalog',async()=>{const m=await import('../guidance20.js');a.ok(m.schools.length>=40);a.ok(m.majors.length>=40);a.equal(Object.keys(m.languages).length,16);for(const k of Object.keys(m.languages))for(const l of ['beginner','intermediate','advanced'])a.ok(m.languagePaths(k,l).length>=2);a.equal(m.careerPaths('Luật kinh tế'),m.paths.law);a.equal(m.careerPaths('Y khoa'),m.paths.health);a.equal(m.careerPaths('Ngành khác'),m.paths.general)});

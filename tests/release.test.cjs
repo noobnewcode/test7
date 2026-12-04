@@ -1,0 +1,1 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');test('GPA forecast',async()=>{const {forecast}=await import('../release.js');assert.ok(Math.abs(forecast(28,28*3.64,135,3.6)-3.58953271028)<1e-8);assert.equal(forecast(28,100,28,3.6),null);assert.ok(forecast(100,200,110,4)>4)});

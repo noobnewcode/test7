@@ -1,0 +1,326 @@
+
+> futurepath-ai@1.0.0-rc.13 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: school catalog includes UTT and supports accentless search and aliases
+ok 1 - school catalog includes UTT and supports accentless search and aliases
+  ---
+  duration_ms: 29.043792
+  type: 'test'
+  ...
+# Subtest: all career groups have assessment questions with explanations
+ok 2 - all career groups have assessment questions with explanations
+  ---
+  duration_ms: 13.367637
+  type: 'test'
+  ...
+# Subtest: scoring preserves rotated answer positions and rejects unanswered questions
+ok 3 - scoring preserves rotated answer positions and rejects unanswered questions
+  ---
+  duration_ms: 0.695241
+  type: 'test'
+  ...
+# Subtest: expanded catalog
+ok 4 - expanded catalog
+  ---
+  duration_ms: 25.034513
+  type: 'test'
+  ...
+# Subtest: exam calculator and flashcard intervals
+ok 5 - exam calculator and flashcard intervals
+  ---
+  duration_ms: 22.023061
+  type: 'test'
+  ...
+# Subtest: upcoming sorts valid incomplete events, exams, goals and preserves input
+ok 6 - upcoming sorts valid incomplete events, exams, goals and preserves input
+  ---
+  duration_ms: 44.996841
+  type: 'test'
+  ...
+# Subtest: rankTasks uses priority and time, completed last, no mutation
+ok 7 - rankTasks uses priority and time, completed last, no mutation
+  ---
+  duration_ms: 0.676643
+  type: 'test'
+  ...
+# Subtest: nav groups contain no repeated destinations
+ok 8 - nav groups contain no repeated destinations
+  ---
+  duration_ms: 0.402668
+  type: 'test'
+  ...
+# Subtest: quiet hours across midnight
+ok 9 - quiet hours across midnight
+  ---
+  duration_ms: 10.744317
+  type: 'test'
+  ...
+# Subtest: retake policies do not mutate original
+ok 10 - retake policies do not mutate original
+  ---
+  duration_ms: 0.556882
+  type: 'test'
+  ...
+# Subtest: overlap and adjacent events
+ok 11 - overlap and adjacent events
+  ---
+  duration_ms: 0.434627
+  type: 'test'
+  ...
+# Subtest: project full A, B and mixed with weighted credits
+ok 12 - project full A, B and mixed with weighted credits
+  ---
+  duration_ms: 27.30232
+  type: 'test'
+  ...
+# Subtest: minimal A count uses largest credits, target already met or unreachable
+ok 13 - minimal A count uses largest credits, target already met or unreachable
+  ---
+  duration_ms: 0.63489
+  type: 'test'
+  ...
+# Subtest: school-specific A points differ
+ok 14 - school-specific A points differ
+  ---
+  duration_ms: 1.270159
+  type: 'test'
+  ...
+# Subtest: minimum retakes by weighted improvement and policies
+ok 15 - minimum retakes by weighted improvement and policies
+  ---
+  duration_ms: 1.265538
+  type: 'test'
+  ...
+# Subtest: retake both calculates added credits, no downgrade
+ok 16 - retake both calculates added credits, no downgrade
+  ---
+  duration_ms: 0.290969
+  type: 'test'
+  ...
+# Subtest: scope year, term, cumulative and pending/exempt isolation
+ok 17 - scope year, term, cumulative and pending/exempt isolation
+  ---
+  duration_ms: 0.42327
+  type: 'test'
+  ...
+# Subtest: graduation scope excludes replaced attempts, year includes both semesters
+ok 18 - graduation scope excludes replaced attempts, year includes both semesters
+  ---
+  duration_ms: 0.389559
+  type: 'test'
+  ...
+# Subtest: graduation budget prevents double counting pending credits
+ok 19 - graduation budget prevents double counting pending credits
+  ---
+  duration_ms: 0.43052
+  type: 'test'
+  ...
+# Subtest: year forecasts by semester and credit-weighted overall
+ok 20 - year forecasts by semester and credit-weighted overall
+  ---
+  duration_ms: 11.470043
+  type: 'test'
+  ...
+# Subtest: minimum count conditional on grade of unlisted future credits
+ok 21 - minimum count conditional on grade of unlisted future credits
+  ---
+  duration_ms: 0.727559
+  type: 'test'
+  ...
+# Subtest: school thresholds and different values for A
+ok 22 - school thresholds and different values for A
+  ---
+  duration_ms: 12.458748
+  type: 'test'
+  ...
+# Subtest: weighted semester and academic year, excludes pending and exempt
+ok 23 - weighted semester and academic year, excludes pending and exempt
+  ---
+  duration_ms: 6.878685
+  type: 'test'
+  ...
+# Subtest: retake cumulative exclusion and positive failing grade
+ok 24 - retake cumulative exclusion and positive failing grade
+  ---
+  duration_ms: 0.283419
+  type: 'test'
+  ...
+# Subtest: custom scale validation and legacy preservation
+ok 25 - custom scale validation and legacy preservation
+  ---
+  duration_ms: 0.57628
+  type: 'test'
+  ...
+# Subtest: goal recommendations change with major and selected languages
+ok 26 - goal recommendations change with major and selected languages
+  ---
+  duration_ms: 22.931675
+  type: 'test'
+  ...
+# Subtest: credit suggestions distinguish schools and programs
+ok 27 - credit suggestions distinguish schools and programs
+  ---
+  duration_ms: 0.763094
+  type: 'test'
+  ...
+# Subtest: credit progress and GPA calculation
+ok 28 - credit progress and GPA calculation
+  ---
+  duration_ms: 0.39715
+  type: 'test'
+  ...
+# Subtest: exam and goal reminder respect completion
+ok 29 - exam and goal reminder respect completion
+  ---
+  duration_ms: 15.753226
+  type: 'test'
+  ...
+# Subtest: push endpoints restricted to known HTTPS providers
+ok 30 - push endpoints restricted to known HTTPS providers
+  ---
+  duration_ms: 11.135207
+  type: 'test'
+  ...
+# Subtest: reminders reject bad dates, bad hours and offsets
+ok 31 - reminders reject bad dates, bad hours and offsets
+  ---
+  duration_ms: 1.219353
+  type: 'test'
+  ...
+# Subtest: duplicate reminder IDs collapsed; invalid entries skipped
+ok 32 - duplicate reminder IDs collapsed; invalid entries skipped
+  ---
+  duration_ms: 21.94893
+  type: 'test'
+  ...
+# Subtest: PWA manifest and precached assets exist
+ok 33 - PWA manifest and precached assets exist
+  ---
+  duration_ms: 1.398283
+  type: 'test'
+  ...
+# Subtest: config exposes only public settings and readiness booleans
+ok 34 - config exposes only public settings and readiness booleans
+  ---
+  duration_ms: 4.847546
+  type: 'test'
+  ...
+# Subtest: rest day
+ok 35 - rest day
+  ---
+  duration_ms: 1.70069
+  type: 'test'
+  ...
+# Subtest: budget preserved and priority
+ok 36 - budget preserved and priority
+  ---
+  duration_ms: 10.119092
+  type: 'test'
+  ...
+# Subtest: zero and invalid budgets
+ok 37 - zero and invalid budgets
+  ---
+  duration_ms: 0.354826
+  type: 'test'
+  ...
+# Subtest: completed goals excluded
+ok 38 - completed goals excluded
+  ---
+  duration_ms: 0.147403
+  type: 'test'
+  ...
+# Subtest: small budget
+ok 39 - small budget
+  ---
+  duration_ms: 0.188385
+  type: 'test'
+  ...
+# Subtest: upper bound
+ok 40 - upper bound
+  ---
+  duration_ms: 0.177388
+  type: 'test'
+  ...
+# Subtest: GPA forecast
+ok 41 - GPA forecast
+  ---
+  duration_ms: 12.211063
+  type: 'test'
+  ...
+# Subtest: reminder before midnight in Vietnam
+ok 42 - reminder before midnight in Vietnam
+  ---
+  duration_ms: 30.924814
+  type: 'test'
+  ...
+# Subtest: merge independent changes
+ok 43 - merge independent changes
+  ---
+  duration_ms: 8.010666
+  type: 'test'
+  ...
+# Subtest: same field conflict
+ok 44 - same field conflict
+  ---
+  duration_ms: 0.329318
+  type: 'test'
+  ...
+# Subtest: arrays not silently overwritten
+ok 45 - arrays not silently overwritten
+  ---
+  duration_ms: 0.233703
+  type: 'test'
+  ...
+# Subtest: dashboard migration and ordering
+ok 46 - dashboard migration and ordering
+  ---
+  duration_ms: 12.148519
+  type: 'test'
+  ...
+# Subtest: report includes empty days and counts completed minutes
+ok 47 - report includes empty days and counts completed minutes
+  ---
+  duration_ms: 1.273214
+  type: 'test'
+  ...
+# Subtest: private fields excluded and remaining budget respected
+ok 48 - private fields excluded and remaining budget respected
+  ---
+  duration_ms: 0.743193
+  type: 'test'
+  ...
+# Subtest: ICS imports local events and excludes unsupported zones
+ok 49 - ICS imports local events and excludes unsupported zones
+  ---
+  duration_ms: 0.978619
+  type: 'test'
+  ...
+# Subtest: backup rejects invalid structure and prototype keys
+ok 50 - backup rejects invalid structure and prototype keys
+  ---
+  duration_ms: 0.861873
+  type: 'test'
+  ...
+# Subtest: snooze triggers once per time window with stable event id
+ok 51 - snooze triggers once per time window with stable event id
+  ---
+  duration_ms: 30.508675
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 484.43324
+
+RC13 isolated browser tests:
+PASS: 7 widths; grouped nav, task sorting, event ordering, direct GPA jump, search, original task handler, no horizontal overflow; isolated DOM fixture.
+PASS: 7 viewport widths (320, 390, 430, 768, 900, 1024, 1440); navigation, menu search, active state, Escape, install action, no page overflow; isolated DOM fixture.
+Full app browser smoke: BLOCKED – ERR_BLOCKED_BY_ADMINISTRATOR at https://futurepath.test/ (not a passing test).
+JavaScript syntax check: PASS
